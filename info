@@ -1,0 +1,14 @@
+# Перейти в папку проекта
+cd ~/Downloads/3Sem_4Lab-master
+
+# Очистить старую сборку и собрать заново
+rm -rf build
+mkdir build
+cd build
+cmake ..
+make
+
+# Собрать и запустить конкретную задачу
+make task1_sync_race && ./task1_sync_race
+make task2_date_search && ./task2_date_search  
+make task3_banker && ./task3_banker
